@@ -92,7 +92,6 @@ Open Jupyter Notebook:
 jupyter notebook
 
 Then run:
-
 notebooks/01_eda.ipynb
 
 notebooks/03_segmentation.ipynb
